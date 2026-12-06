@@ -65,3 +65,4 @@ Antes de escrever os temas da semana, consulte `DATAS_COMEMORATIVAS.md` (raiz do
 - Status (08/11/2026): Reels agendados de 19/10 a 27/10 e de 02/11 a 11/11/2026. Os 3 últimos cortes livres foram usados em 09–11/11 (aovivo). **Não há mais cortes livres**: precisa de vídeos novos aprovados pelo David antes de agendar a partir de 12/11.
 - Status (22/11/2026): continua sem cortes livres em `cortes.json` (todos com `usado_em`). Nenhum Reels novo agendado; último Reels em 11/11. Aguardando vídeos novos aprovados pelo David.
 - Status (29/11/2026): continua sem cortes livres em `cortes.json` (todos com `usado_em`). Nenhum Reels novo agendado; último Reels em 11/11. Aguardando vídeos novos aprovados pelo David.
+- Status (06/12/2026): continua sem cortes livres em `cortes.json` (todos com `usado_em`). Nenhum Reels novo agendado; último Reels em 11/11. Carrosséis e stories pausados desde 03/11. Aguardando vídeos novos aprovados pelo David.
